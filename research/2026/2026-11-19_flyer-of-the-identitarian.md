@@ -2,6 +2,9 @@
 title: "Flyer of the Identitarian"
 date: 2026-11-19
 type: research
+topic: "Society & Politics"
+tags: ["society-politics", "austria", "extremism"]
+summary: "On 9 November 2026, the Identitarian Movement Austria (Identitäre Bewegung Österreich, IBÖ) distributed flyers to students outside two Viennese gymnasiums (grammar schools) in the districts of Hietzing and Floridsdorf. The action took place on the anniversary…"
 ---
 
 # OMNITHEON Research: Flyer of the Identitarian

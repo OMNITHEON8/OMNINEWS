@@ -1,23 +1,29 @@
 ---
-title: "Russia-Ukraine war and its possible outcomes"
+title: "Russia-Ukraine War and Its Possible Outcomes"
 date: 2026-10-14
 type: report
+topic: "Geopolitics"
+tags: ["geopolitics", "russia", "ukraine", "war"]
 confidence: 0.10
+sources: 0
+facts: 261
+conflicts: 37
+summary: "This analysis examines Russia-Ukraine war and its possible outcomes based on 261 extracted facts/claims from multiple sources. The most certain finding: In 2025, Libya’s eastern-based anti-drugs agency seized over 6.4 tonnes of hashish, 68.4 kg of cocaine…"
 ---
 
-# OMNITHEON Analysis: Russia-Ukraine war and its possible outcomes
+# OMNITHEON Analysis: Russia-Ukraine War and Its Possible Outcomes
 
 **Generated:** 2026-10-14 14:08:56
 **Period:** Unknown
 **Sources:** 0 | **Items:** 0 | **Facts:** 261 | **Conflicts:** 37
 **Overall Confidence:** 0.10/1.00
-**Data Export:** russia-ukraine_war_and_its_possible_outcomes_20261014_140856_data
 
-> 🚨 **VERY LOW CONFIDENCE** (0.10/1.00) — Analysis based on sparse, conflicting, or low-reliability data. Treat all scenarios as highly speculative.
+> [!CAUTION]
+> **VERY LOW CONFIDENCE** (0.10/1.00) — Analysis based on sparse, conflicting, or low-reliability data. Treat all scenarios as highly speculative.
 
 ## Executive Summary
 
-This analysis examines **Russia-Ukraine war and its possible outcomes** based on 261 extracted facts/claims from multiple sources. The most certain finding: In 2025, Libya&rsquo;s eastern-based anti-drugs agency seized over 6.4 tonnes of hashish, 68.4 kg of cocaine, and nearly 1.9 million narcotic tablets worth a total of $34.3 million, according to the L... The realistic scenario (**medium likelihood**) suggests: As the conflict in Ukraine continues, Russia and the West engage in a series of diplomatic efforts and military build-ups, leading to a stalemate. The US and Russia reach a deal on diesel supplies, but tensions remain high. Meanwhile, the Ebola outbreak in the DRC worsens, and France struggles to re Overall analytical confidence: **0.10/1.00**. **Note:** A heretic scenario exploring alternative narratives is included.
+This analysis examines **Russia-Ukraine war and its possible outcomes** based on 261 extracted facts/claims from multiple sources. The most certain finding: In 2025, Libya’s eastern-based anti-drugs agency seized over 6.4 tonnes of hashish, 68.4 kg of cocaine, and nearly 1.9 million narcotic tablets worth a total of $34.3 million, according to the L... The realistic scenario (**medium likelihood**) suggests: As the conflict in Ukraine continues, Russia and the West engage in a series of diplomatic efforts and military build-ups, leading to a stalemate. The US and Russia reach a deal on diesel supplies, but tensions remain high. Meanwhile, the Ebola outbreak in the DRC worsens, and France struggles to re Overall analytical confidence: **0.10/1.00**. **Note:** A heretic scenario exploring alternative narratives is included.
 
 ## Source Bibliography
 
@@ -28,16 +34,16 @@ No sources recorded.
 **Total extracted:** 261 | **Facts:** 54 | **Claims:** 39 | **Statistics:** 45 | **Quotes:** 123
 
 ### High-Confidence Facts (≥0.8)
-- **[135]** (rt, rel=0.3) In 2025, Libya&rsquo;s eastern-based anti-drugs agency seized over 6.4 tonnes of hashish, 68.4 kg of cocaine, and nearly 1.9 million narcotic tablets worth a total of $34.3 million, according to the L
+- **[135]** (rt, rel=0.3) In 2025, Libya’s eastern-based anti-drugs agency seized over 6.4 tonnes of hashish, 68.4 kg of cocaine, and nearly 1.9 million narcotic tablets worth a total of $34.3 million, according to the L
 - **[118]** (rt, rel=0.3) The massive cyberattack has left retailers facing millions of euros in losses, with some stores forced to close temporarily. According to Le Monde, the attack struck overnight into Monday, affecting a
 - **[131]** (rt, rel=0.3) Several suspects were arrested in the operation, with investigators saying the drugs were smuggled across the border from Egypt. The shipment, valued at approximately 6 million Libyan dinars ($934,000
-- **[142]** (rt, rel=0.3) The facility can process more than 600 metric tons of precious metals annually and has &ldquo;the capacity to serve not only Ethiopia but also the broader East African and pan-African markets,&rdquo; 
-- **[133]** (rt, rel=0.3) READ MORE: Gadaffi ecstacy bust: Libya now a narcotics hub for European drugs (PHOTOS) In another operation in Tobruk on June 10, Libya&rsquo;s anti-drugs agency reported seizing 86,900 tablets of Tam
+- **[142]** (rt, rel=0.3) The facility can process more than 600 metric tons of precious metals annually and has “the capacity to serve not only Ethiopia but also the broader East African and pan-African markets,” 
+- **[133]** (rt, rel=0.3) READ MORE: Gadaffi ecstacy bust: Libya now a narcotics hub for European drugs (PHOTOS) In another operation in Tobruk on June 10, Libya’s anti-drugs agency reported seizing 86,900 tablets of Tam
 - **[151]** (dw_en, rel=0.9) This over 1,000-page masterpiece offers a panoramic view of society in the 19th century and exposes the collapse of a merchant family: unrecognized sons, disillusioned daughters and the loss of middle
 - **[161]** (rt, rel=0.3) Houthi strikes on the airport on Saturday left 12 people dead, including four Saudi nationals, and more than 300 injured. Another attack the following day killed a Pakistani national and injured 11 ot
 - **[166]** (rt, rel=0.3) At least 385 people have been killed or wounded by Saudi strikes since September 3, many of them women and children, according to the Houthi health authorities.
-- **[167]** (rt, rel=0.3) She accused Trump of using &ldquo;baseless lies and smear campaigns&rdquo; as a means of &ldquo;political intimidation.&rdquo; 🚨 UPDATE: After over 5 HOURS, DHS has JUST NOW completed their raid at Il
-- **[191]** (rt, rel=0.3) Police announced on Monday that officers conducted nearly 80,000 inspections of educational institutions, detained 135 people, and identified 311 suspected criminal offenses. &ldquo;Police operations 
+- **[167]** (rt, rel=0.3) She accused Trump of using “baseless lies and smear campaigns” as a means of “political intimidation.” 🚨 UPDATE: After over 5 HOURS, DHS has JUST NOW completed their raid at Il
+- **[191]** (rt, rel=0.3) Police announced on Monday that officers conducted nearly 80,000 inspections of educational institutions, detained 135 people, and identified 311 suspected criminal offenses. “Police operations 
 
 ## Conflicting Reports
 
@@ -52,7 +58,7 @@ No sources recorded.
 - *Intermarché, Super U and Carrefour are affected, with the cold chain broken and tons of food destroy... vs This over 1,000-page masterpiece offers a panoramic view of society in the 19th century and exposes ...*
 
 ### MEDIUM: different_casualties
-- **Source A** (state_russia): Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Security Council meeting on nuclear non-proliferation regarding North Korea, on March 23, 2023. ©&nbsp; A
+- **Source A** (state_russia): Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Security Council meeting on nuclear non-proliferation regarding North Korea, on March 23, 2023. ©  A
 - **Source B** (center): Rwanda will host Africa's first Formula One Grand Prix since 1993 in "the early 2030s" after the circuit announced a decade-long deal with the country on Tuesday. The East African nation has been chas
 - *Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Secur... vs Rwanda will host Africa's first Formula One Grand Prix since 1993 in "the early 2030s" after the cir...*
 
@@ -63,28 +69,28 @@ No sources recorded.
 
 ### MEDIUM: different_casualties
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
-- **Source B** (state_russia): The operation lasted approximately 90 minutes, with the pope spending about three hours in the operating room. Doctors reported no complications. &nbsp; Read more Pope condemns death penalty amid US e
+- **Source B** (state_russia): The operation lasted approximately 90 minutes, with the pope spending about three hours in the operating room. Doctors reported no complications.   Read more Pope condemns death penalty amid US e
 - *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs The operation lasted approximately 90 minutes, with the pope spending about three hours in the opera...*
 
 ### MEDIUM: different_casualties
-- **Source A** (state_russia): Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Security Council meeting on nuclear non-proliferation regarding North Korea, on March 23, 2023. ©&nbsp; A
+- **Source A** (state_russia): Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Security Council meeting on nuclear non-proliferation regarding North Korea, on March 23, 2023. ©  A
 - **Source B** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
 - *Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Secur... vs A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec...*
 
 ### MEDIUM: different_casualties
-- **Source A** (state_russia): Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Security Council meeting on nuclear non-proliferation regarding North Korea, on March 23, 2023. ©&nbsp; A
+- **Source A** (state_russia): Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Security Council meeting on nuclear non-proliferation regarding North Korea, on March 23, 2023. ©  A
 - **Source B** (center): Turkish authorities appointed a government trustee to run popular broadcaster Halk TV on Wednesday after police raided its headquarters, halting live broadcasts and arresting 11 people. Halk chairman 
 - *Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Secur... vs Turkish authorities appointed a government trustee to run popular broadcaster Halk TV on Wednesday a...*
 
 ### MEDIUM: different_casualties
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
-- **Source B** (state_russia): Intervention des forces de l'ordre et des pompiers. https://t.co/lQ04gw7Bn1&mdash; CLPRESS / Agence de presse (@CLPRESSFR) October 13, 2026 Interior Minister Laurent Nunez also accused the left-wing g
-- *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs Intervention des forces de l'ordre et des pompiers. https://t.co/lQ04gw7Bn1&mdash; CLPRESS / Agence ...*
+- **Source B** (state_russia): Intervention des forces de l'ordre et des pompiers. https://t.co/lQ04gw7Bn1— CLPRESS / Agence de presse (@CLPRESSFR) October 13, 2026 Interior Minister Laurent Nunez also accused the left-wing g
+- *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs Intervention des forces de l'ordre et des pompiers. https://t.co/lQ04gw7Bn1— CLPRESS / Agence ...*
 
 ### MEDIUM: different_casualties
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
-- **Source B** (state_russia): By October 12, the story had been reported by Germany&rsquo;s Der Standard and Focus. That morning, Ukrainian leader Vladimir Zelensky spread it further, claiming at the Warsaw Security Forum that his
-- *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs By October 12, the story had been reported by Germany&rsquo;s Der Standard and Focus. That morning, ...*
+- **Source B** (state_russia): By October 12, the story had been reported by Germany’s Der Standard and Focus. That morning, Ukrainian leader Vladimir Zelensky spread it further, claiming at the Warsaw Security Forum that his
+- *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs By October 12, the story had been reported by Germany’s Der Standard and Focus. That morning, ...*
 
 ### MEDIUM: different_casualties
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
@@ -92,7 +98,7 @@ No sources recorded.
 - *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs Dwindling oil inventories, low gas stocks and mounting public debt are leaving European economies ex...*
 
 ### MEDIUM: different_casualties
-- **Source A** (state_russia): Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Security Council meeting on nuclear non-proliferation regarding North Korea, on March 23, 2023. ©&nbsp; A
+- **Source A** (state_russia): Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Security Council meeting on nuclear non-proliferation regarding North Korea, on March 23, 2023. ©  A
 - **Source B** (center): World leaders, Catholics across the globe and senior cardinals at the Vatican offered prayers for Pope Leo on Wednesday after doctors announced the 71-year-old pontiff had been diagnosed with lung can
 - *Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Secur... vs World leaders, Catholics across the globe and senior cardinals at the Vatican offered prayers for Po...*
 
@@ -103,22 +109,22 @@ No sources recorded.
 
 ### MEDIUM: different_actors
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
-- **Source B** (state_russia): Trump&rsquo;s comments came after he suggested it is time for Ukraine to get a &ldquo;new president.&rdquo; Speaking to reporters on Monday, Trump claimed both Moscow and Kiev support the energy cease
-- *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs Trump&rsquo;s comments came after he suggested it is time for Ukraine to get a &ldquo;new president....*
+- **Source B** (state_russia): Trump’s comments came after he suggested it is time for Ukraine to get a “new president.” Speaking to reporters on Monday, Trump claimed both Moscow and Kiev support the energy cease
+- *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs Trump’s comments came after he suggested it is time for Ukraine to get a “new president....*
 
 ### MEDIUM: different_casualties
-- **Source A** (state_russia): Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Security Council meeting on nuclear non-proliferation regarding North Korea, on March 23, 2023. ©&nbsp; A
+- **Source A** (state_russia): Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Security Council meeting on nuclear non-proliferation regarding North Korea, on March 23, 2023. ©  A
 - **Source B** (center): This over 1,000-page masterpiece offers a panoramic view of society in the 19th century and exposes the collapse of a merchant family: unrecognized sons, disillusioned daughters and the loss of middle
 - *Anna Evstigneeva, Deputy Permanent Representative of Russia to the United Nations, speaks at a Secur... vs This over 1,000-page masterpiece offers a panoramic view of society in the 19th century and exposes ...*
 
 ### MEDIUM: different_actors
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
-- **Source B** (state_russia): Bloomberg reported last month that NATO members faced delivery delays of up to several years as Washington prioritized rebuilding its own inventories. Germany&rsquo;s requests for accelerated Tomahawk
+- **Source B** (state_russia): Bloomberg reported last month that NATO members faced delivery delays of up to several years as Washington prioritized rebuilding its own inventories. Germany’s requests for accelerated Tomahawk
 - *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs Bloomberg reported last month that NATO members faced delivery delays of up to several years as Wash...*
 
 ### MEDIUM: different_casualties
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
-- **Source B** (state_russia): Police announced on Monday that officers conducted nearly 80,000 inspections of educational institutions, detained 135 people, and identified 311 suspected criminal offenses. &ldquo;Police operations 
+- **Source B** (state_russia): Police announced on Monday that officers conducted nearly 80,000 inspections of educational institutions, detained 135 people, and identified 311 suspected criminal offenses. “Police operations 
 - *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs Police announced on Monday that officers conducted nearly 80,000 inspections of educational institut...*
 
 ### MEDIUM: different_casualties
@@ -128,8 +134,8 @@ No sources recorded.
 
 ### MEDIUM: different_casualties
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
-- **Source B** (state_russia): I&rsquo;ve had the clear answer that yes, there was.&rdquo; Burnham did not identify who provided the assessment, what evidence supports it, or whether any alleged interference affected the result. De
-- *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs I&rsquo;ve had the clear answer that yes, there was.&rdquo; Burnham did not identify who provided th...*
+- **Source B** (state_russia): I’ve had the clear answer that yes, there was.” Burnham did not identify who provided the assessment, what evidence supports it, or whether any alleged interference affected the result. De
+- *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs I’ve had the clear answer that yes, there was.” Burnham did not identify who provided th...*
 
 ### MEDIUM: different_casualties
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
@@ -163,8 +169,8 @@ No sources recorded.
 
 ### MEDIUM: different_casualties
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
-- **Source B** (state_russia): https://t.co/Ac8YyhJ2Cz&mdash; CLPRESS / Agence de presse (@CLPRESSFR) October 13, 2026 🔴 La police complètement submergée par les jets de pavés, place Vauban Une voiture en flammes et des équipements
-- *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs https://t.co/Ac8YyhJ2Cz&mdash; CLPRESS / Agence de presse (@CLPRESSFR) October 13, 2026 🔴 La police ...*
+- **Source B** (state_russia): https://t.co/Ac8YyhJ2Cz— CLPRESS / Agence de presse (@CLPRESSFR) October 13, 2026 🔴 La police complètement submergée par les jets de pavés, place Vauban Une voiture en flammes et des équipements
+- *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs https://t.co/Ac8YyhJ2Cz— CLPRESS / Agence de presse (@CLPRESSFR) October 13, 2026 🔴 La police ...*
 
 ### MEDIUM: different_casualties
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
@@ -178,7 +184,7 @@ No sources recorded.
 
 ### MEDIUM: different_casualties
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
-- **Source B** (state_russia): It also used over 1,500 high-end Patriot interceptors, or about 65% of its reserves, as of late July. Reuters also reported in August that the US army had used &ldquo;virtually all&rdquo; of its high-
+- **Source B** (state_russia): It also used over 1,500 high-end Patriot interceptors, or about 65% of its reserves, as of late July. Reuters also reported in August that the US army had used “virtually all” of its high-
 - *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs It also used over 1,500 high-end Patriot interceptors, or about 65% of its reserves, as of late July...*
 
 ### MEDIUM: different_casualties
@@ -188,8 +194,8 @@ No sources recorded.
 
 ### MEDIUM: different_casualties
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
-- **Source B** (state_russia): According to Sudanese sources, the refusal stemmed from al-Burhan&rsquo;s unwillingness to sign a 90-day ceasefire agreement proposed by Massad Boulos, the senior adviser to the US president on Arab a
-- *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs According to Sudanese sources, the refusal stemmed from al-Burhan&rsquo;s unwillingness to sign a 90...*
+- **Source B** (state_russia): According to Sudanese sources, the refusal stemmed from al-Burhan’s unwillingness to sign a 90-day ceasefire agreement proposed by Massad Boulos, the senior adviser to the US president on Arab a
+- *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs According to Sudanese sources, the refusal stemmed from al-Burhan’s unwillingness to sign a 90...*
 
 ### MEDIUM: different_casualties
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
@@ -197,9 +203,9 @@ No sources recorded.
 - *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs More than 6,800 people have been detained since the demonstrations began last month, when students j...*
 
 ### MEDIUM: different_casualties
-- **Source A** (state_russia): And I&rsquo;ve had the clear answer that yes, there was.&rdquo; According to Reuters, he did not provide evidence of the alleged interference attempts. Reform UK leader Nigel Farage, who was a leading
+- **Source A** (state_russia): And I’ve had the clear answer that yes, there was.” According to Reuters, he did not provide evidence of the alleged interference attempts. Reform UK leader Nigel Farage, who was a leading
 - **Source B** (center): This over 1,000-page masterpiece offers a panoramic view of society in the 19th century and exposes the collapse of a merchant family: unrecognized sons, disillusioned daughters and the loss of middle
-- *And I&rsquo;ve had the clear answer that yes, there was.&rdquo; According to Reuters, he did not pro... vs This over 1,000-page masterpiece offers a panoramic view of society in the 19th century and exposes ...*
+- *And I’ve had the clear answer that yes, there was.” According to Reuters, he did not pro... vs This over 1,000-page masterpiece offers a panoramic view of society in the 19th century and exposes ...*
 
 ### MEDIUM: different_casualties
 - **Source A** (center): A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the secret operation ​that blew up the Nord Stream gas pipelines in September 2022, severing western Europe
@@ -207,9 +213,9 @@ No sources recorded.
 - *A Ukrainian ex-military officer goes on trial in Germany on Wednesday, accused of organising the sec... vs The warning comes as Washington struggles to replenish missile stocks depleted by its war against Ir...*
 
 ### MEDIUM: different_casualties
-- **Source A** (state_russia): By October 12, the story had been reported by Germany&rsquo;s Der Standard and Focus. That morning, Ukrainian leader Vladimir Zelensky spread it further, claiming at the Warsaw Security Forum that his
+- **Source A** (state_russia): By October 12, the story had been reported by Germany’s Der Standard and Focus. That morning, Ukrainian leader Vladimir Zelensky spread it further, claiming at the Warsaw Security Forum that his
 - **Source B** (center): This over 1,000-page masterpiece offers a panoramic view of society in the 19th century and exposes the collapse of a merchant family: unrecognized sons, disillusioned daughters and the loss of middle
-- *By October 12, the story had been reported by Germany&rsquo;s Der Standard and Focus. That morning, ... vs This over 1,000-page masterpiece offers a panoramic view of society in the 19th century and exposes ...*
+- *By October 12, the story had been reported by Germany’s Der Standard and Focus. That morning, ... vs This over 1,000-page masterpiece offers a panoramic view of society in the 19th century and exposes ...*
 
 ### MEDIUM: different_casualties
 - **Source A** (state_russia): Trump announced initial deliveries of more than 300,000 tons, followed by another 500,000 tons in November, and 1 million tons thereafter.
@@ -223,20 +229,20 @@ No sources recorded.
 
 ### HIGH: direct_contradiction
 - **Source A** (center): Kyiv relies heavily on US intelligence for early warnings of missile strikes and for its own targeting of Russian military sites, experts and officials say.
-- **Source B** (state_russia): The attacks come amid mounting US criticism of Kiev&rsquo;s strikes on Russia, particularly against oil refineries. US President Donald Trump lashed out at Ukrainian leader Vladimir Zelensky on Saturd
-- *Kyiv relies heavily on US intelligence for early warnings of missile strikes and for its own targeti... vs The attacks come amid mounting US criticism of Kiev&rsquo;s strikes on Russia, particularly against ...*
+- **Source B** (state_russia): The attacks come amid mounting US criticism of Kiev’s strikes on Russia, particularly against oil refineries. US President Donald Trump lashed out at Ukrainian leader Vladimir Zelensky on Saturd
+- *Kyiv relies heavily on US intelligence for early warnings of missile strikes and for its own targeti... vs The attacks come amid mounting US criticism of Kiev’s strikes on Russia, particularly against ...*
 
 ## Identified Data Gaps
 
 ### Low Reliability Coverage (10)
-- According to Sudanese sources, the refusal stemmed from al-Burhan&rsquo;s unwillingness to sign a 90
+- According to Sudanese sources, the refusal stemmed from al-Burhan’s unwillingness to sign a 90
 - Read more The US has a secret plan for Libya. It will backfire Visa scandal The US decision to deny 
 - The US State Department, however, declined to comment on the visa controversy. Spokesperson Tommy Pi
 - Al-Burhan, who was scheduled to speak at the General Assembly on September 24, ultimately canceled h
 - Deputy Chairman of the Supreme (Sovereign) Council of Sudan, Colonel‑General Muhammad Daglo (“Hamidt
 
 ### Single Source Claims (10)
-- According to Sudanese sources, the refusal stemmed from al-Burhan&rsquo;s unwillingness to sign a 90
+- According to Sudanese sources, the refusal stemmed from al-Burhan’s unwillingness to sign a 90
 - Read more The US has a secret plan for Libya. It will backfire Visa scandal The US decision to deny 
 - The US State Department, however, declined to comment on the visa controversy. Spokesperson Tommy Pi
 - Al-Burhan, who was scheduled to speak at the General Assembly on September 24, ultimately canceled h

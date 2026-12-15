@@ -2,7 +2,13 @@
 title: "Ukraine 2014 Crimea"
 date: 2026-10-14
 type: report
+topic: "Geopolitics"
+tags: ["geopolitics", "ukraine", "crimea"]
 confidence: 0.66
+sources: 1
+facts: 3
+conflicts: 0
+summary: "This analysis examines Ukraine 2014 Crimea based on 3 extracted facts/claims from multiple sources. The realistic scenario (high likelihood) suggests: On February 27, 2014, armed men seized key government buildings in Crimea, setting the stage for a…"
 ---
 
 # OMNITHEON Analysis: Ukraine 2014 Crimea
@@ -11,9 +17,9 @@ confidence: 0.66
 **Period:** 2014-02-27 to 2014-04-15
 **Sources:** 1 | **Items:** 5 | **Facts:** 3 | **Conflicts:** 0
 **Overall Confidence:** 0.66/1.00
-**Data Export:** ukraine_2014_crimea_20261014_173923_data
 
-> ⚠️ **MODERATE CONFIDENCE** (0.66/1.00) — Key findings supported by reliable sources, but some conflicts or gaps exist.
+> [!IMPORTANT]
+> **MODERATE CONFIDENCE** (0.66/1.00) — Key findings supported by reliable sources, but some conflicts or gaps exist.
 
 ## Executive Summary
 

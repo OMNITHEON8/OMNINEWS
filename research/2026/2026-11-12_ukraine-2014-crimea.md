@@ -2,7 +2,13 @@
 title: "Ukraine 2014 Crimea"
 date: 2026-11-12
 type: research
+topic: "Geopolitics"
+tags: ["geopolitics", "ukraine", "crimea"]
 confidence: 0.60
+sources: 1
+facts: 3
+conflicts: 0
+summary: "This research dossier examines Ukraine 2014 Crimea based on 3 extracted facts/claims from multiple sources. Overall analytical confidence: 0.60/1.00. This dossier presents verified facts and claims without scenario predictions."
 ---
 
 # OMNITHEON Research: Ukraine 2014 Crimea
@@ -11,9 +17,9 @@ confidence: 0.60
 **Period:** 2014-02-27 to 2014-04-15
 **Sources:** 1 | **Items:** 5 | **Facts:** 3 | **Conflicts:** 0
 **Overall Confidence:** 0.60/1.00
-**Data Export:** ukraine_2014_crimea_20261112_151437_data
 
-> ⚠️ **MODERATE CONFIDENCE** (0.60/1.00) — Key findings supported by reliable sources, but some conflicts or gaps exist.
+> [!IMPORTANT]
+> **MODERATE CONFIDENCE** (0.60/1.00) — Key findings supported by reliable sources, but some conflicts or gaps exist.
 
 ## Executive Summary
 

@@ -1,19 +1,25 @@
 ---
-title: "ghost jobs fake job postings"
+title: "Ghost Jobs Fake Job Postings"
 date: 2026-12-06
 type: research
+topic: "Economy & Labor"
+tags: ["economy-labor", "labor"]
 confidence: 0.39
+sources: 0
+facts: 4
+conflicts: 0
+summary: "This research dossier examines ghost jobs fake job postings based on 4 extracted facts/claims from multiple sources. The most certain finding: The Khabarovsk TOR already has around 130 resident companies with more than 474 billion rubles in pledged…"
 ---
 
-# OMNITHEON Research: ghost jobs fake job postings
+# OMNITHEON Research: Ghost Jobs Fake Job Postings
 
 **Generated:** 2026-12-06 16:59:45
 **Period:** Unknown
 **Sources:** 0 | **Items:** 0 | **Facts:** 4 | **Conflicts:** 0
 **Overall Confidence:** 0.39/1.00
-**Data Export:** ghost_jobs_fake_job_postings_20261206_165944_data
 
-> 🚨 **VERY LOW CONFIDENCE** (0.39/1.00) — Analysis based on sparse, conflicting, or low-reliability data. Treat all scenarios as highly speculative.
+> [!CAUTION]
+> **VERY LOW CONFIDENCE** (0.39/1.00) — Analysis based on sparse, conflicting, or low-reliability data. Treat all scenarios as highly speculative.
 > *Per MANIFEST flock theory: consensus among sources is not proof. Single-source claims are unverified. Absence of coverage is information, not confirmation. You remain the arbiter.*
 
 ## Executive Summary

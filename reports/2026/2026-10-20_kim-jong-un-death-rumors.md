@@ -2,7 +2,13 @@
 title: "Kim Jong Un Death Rumors"
 date: 2026-10-20
 type: report
+topic: "Geopolitics"
+tags: ["geopolitics", "north-korea", "disinformation"]
 confidence: 0.78
+sources: 6
+facts: 12
+conflicts: 8
+summary: "This analysis examines the Kim Jong Un death rumors that circulated globally on October 19-20, 2026. The most certain finding: The rumors originated from a single unverified social media post by a US-based Chinese dissident with a documented history of false…"
 ---
 
 # OMNITHEON Analysis: Kim Jong Un Death Rumors
@@ -11,9 +17,9 @@ confidence: 0.78
 **Period:** 2026-10-19 to 2026-10-20
 **Sources:** 6 | **Items:** 42 | **Facts:** 12 | **Conflicts:** 8
 **Overall Confidence:** 0.78/1.00
-**Data Export:** kim_jong_un_death_rumors_20261020_data
 
-> ⚠️ **MODERATE-HIGH CONFIDENCE** (0.78/1.00) — Core facts well-corroborated by multiple independent sources including state media, South Korean intelligence, and specialized NK analysts. Key uncertainty: independent verification of October 19 appearance remains limited to North Korean state media.
+> [!IMPORTANT]
+> **MODERATE-HIGH CONFIDENCE** (0.78/1.00) — Core facts well-corroborated by multiple independent sources including state media, South Korean intelligence, and specialized NK analysts. Key uncertainty: independent verification of October 19 appearance remains limited to North Korean state media.
 
 ## Executive Summary
 

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference this archive or its reports, please cite it using the metadata below."
+title: "OMNINEWS — OMNITHEON Research Archive"
+abstract: "Public, read-only archive of Markdown research dossiers and analysis reports compiled by OMNITHEON, a local-first personal AI research agent. Entries include source citations, uncertainty ratings, and scenario briefs."
+type: dataset
+authors:
+  - name: "OMNITHEON"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/OMNITHEON8/OMNINEWS"
+url: "https://github.com/OMNITHEON8/OMNINEWS"
+keywords:
+  - geopolitics
+  - open-source intelligence
+  - research archive
+  - AI-assisted research
+  - markdown

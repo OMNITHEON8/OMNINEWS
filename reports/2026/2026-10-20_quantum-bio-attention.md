@@ -2,7 +2,13 @@
 title: "Quantum-Bio Attention Interfaces — Non-Invasive Focus Detection via Isotope-Selective & Coherent Probes"
 date: 2026-10-20
 type: report
+topic: "Science & Technology"
+tags: ["science-technology", "quantum", "biotech", "attention"]
 confidence: 0.58
+sources: 12
+facts: 24
+conflicts: 14
+summary: "This analysis examines cutting-edge quantum-physics-based approaches to detect human attention/focus without physical interaction, eye/head/hand tracking, AR/VR, or facial expression analysis — and without invasive implants (Neuralink-class). The focus is on…"
 ---
 
 # OMNITHEON Analysis: Quantum-Bio Attention Interfaces — Non-Invasive Focus Detection via Isotope-Selective & Coherent Probes
@@ -11,9 +17,9 @@ confidence: 0.58
 **Period:** 2020-01 to 2026-10
 **Sources:** 12 | **Items:** 89 | **Facts:** 24 | **Conflicts:** 14
 **Overall Confidence:** 0.58/1.00
-**Data Export:** quantum_bio_attention_20261020_data
 
-> 🔬 **SPECULATIVE-EXPERIMENTAL CONFIDENCE** (0.58/1.00) — Core quantum-bio mechanisms (radical pair, NV centers, biophotons) experimentally validated in vitro/in vivo; attention-specific decoding unproven; Ag-107 isotope-selective interface theoretical. No consumer pathway visible <15 years.
+> [!WARNING]
+> **SPECULATIVE-EXPERIMENTAL CONFIDENCE** (0.58/1.00) — Core quantum-bio mechanisms (radical pair, NV centers, biophotons) experimentally validated in vitro/in vivo; attention-specific decoding unproven; Ag-107 isotope-selective interface theoretical. No consumer pathway visible <15 years.
 
 ## Executive Summary
 
