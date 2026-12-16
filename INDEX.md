@@ -2,7 +2,7 @@
 
 Public archive of 7 OMNITHEON research entries, grouped by topic and sorted newest first.
 
-**7 entries** · **3 reports** · **4 research** · **6 topics** · **Coverage:** 2026-10-15 – 2026-12-06
+**7 entries** · **3 reports** · **4 research dossiers** · **6 topics** · **Coverage:** 2026-10-15 – 2026-12-06
 
 [README](README.md) · [Methodology](METHODOLOGY.md) · [Reports](reports/index.md) · [Research](research/index.md) · [Topics](topics/index.md) · [Knowledge graph](GRAPH.md)
 
