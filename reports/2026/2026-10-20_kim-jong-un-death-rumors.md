@@ -230,8 +230,8 @@ The October 19 exhibition appearance was staged using a body double or pre-recor
 <!-- OMNINEWS:RELATED:START -->
 ## Navigation
 
-**Previous in Reports:** [France Cyber Cold Chain](2026-10-15_france-cyber-cold-chain.md) · 2026-10-15  
-**Next in Reports:** [Quantum-Bio Attention Interfaces — Non-Invasive Focus Detection via Isotope-Selective & Coherent Probes](2026-10-20_quantum-bio-attention.md) · 2026-10-20  
+**Previous:** [France Cyber Cold Chain](2026-10-15_france-cyber-cold-chain.md) · 2026-10-15  
+**Next:** [Quantum-Bio Attention Interfaces — Non-Invasive Focus Detection via Isotope-Selective & Coherent Probes](2026-10-20_quantum-bio-attention.md) · 2026-10-20  
 **Section:** [Reports index](../index.md) · [Full index](../../INDEX.md)
 
 ## Related

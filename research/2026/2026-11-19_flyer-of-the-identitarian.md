@@ -164,8 +164,8 @@ The action occurred on **9 November 2026**, the anniversary of the beginning of 
 <!-- OMNINEWS:RELATED:START -->
 ## Navigation
 
-**Previous in Research:** [Ukraine 2014 Crimea](2026-11-12_ukraine-2014-crimea.md) · 2026-11-12  
-**Next in Research:** [Ghost Jobs Fake Job Postings](2026-12-06_ghost-jobs-fake-job-postings.md) · 2026-12-06  
+**Previous:** [Ukraine 2014 Crimea](2026-11-12_ukraine-2014-crimea.md) · 2026-11-12  
+**Next:** [Ghost Jobs Fake Job Postings](2026-12-06_ghost-jobs-fake-job-postings.md) · 2026-12-06  
 **Section:** [Research index](../index.md) · [Full index](../../INDEX.md)
 
 ## Related

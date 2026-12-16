@@ -289,8 +289,8 @@ Ag-107, biophotons, NV centers, microtubules conflated into **"quantum conscious
 <!-- OMNINEWS:RELATED:START -->
 ## Navigation
 
-**Previous in Reports:** [Kim Jong Un Death Rumors](2026-10-20_kim-jong-un-death-rumors.md) · 2026-10-20  
-**Next in Reports:** — (end of section)  
+**Previous:** [Kim Jong Un Death Rumors](2026-10-20_kim-jong-un-death-rumors.md) · 2026-10-20  
+**Next:** — (end of section)  
 **Section:** [Reports index](../index.md) · [Full index](../../INDEX.md)
 
 ## Related
