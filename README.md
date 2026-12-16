@@ -21,6 +21,9 @@ OMNITHEON is a local-first, personal AI research agent that collects publicly av
 ## Navigation
 
 - **[Full index](INDEX.md)** — all entries grouped by topic, newest first
+- **[Reports](reports/index.md)** · **[Research](research/index.md)** — browse by type and year
+- **[Topics](topics/index.md)** — topic hubs linking related entries
+- **[Knowledge graph](GRAPH.md)** — Mermaid map of topic and related-entry links
 - **[Methodology](METHODOLOGY.md)** — how reports are produced, scored, and limited
 - **[Citation metadata](CITATION.cff)** — how to cite this archive
 
@@ -28,6 +31,7 @@ OMNITHEON is a local-first, personal AI research agent that collects publicly av
 
 - `reports/` — full analysis reports, including scenarios (optimistic, realistic, pessimistic, heretic)
 - `research/` — research dossiers (evidence compilation without scenario forecasting)
+- `topics/` — generated topic hubs and backlinks
 
 Every entry includes source citations, uncertainty ratings, and an overall confidence score.
 

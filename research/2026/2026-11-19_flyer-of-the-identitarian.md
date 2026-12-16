@@ -160,3 +160,9 @@ The action occurred on **9 November 2026**, the anniversary of the beginning of 
 **End of Research Dossier**
 
 *This document records publicly available information. It contains no value judgments by the author regarding the positions presented.*
+
+<!-- OMNINEWS:RELATED:START -->
+## Related
+
+**Topic:** [Society & Politics](../../topics/society-politics.md)
+<!-- OMNINEWS:RELATED:END -->
