@@ -162,6 +162,10 @@ The action occurred on **9 November 2026**, the anniversary of the beginning of 
 *This document records publicly available information. It contains no value judgments by the author regarding the positions presented.*
 
 <!-- OMNINEWS:RELATED:START -->
+> back to archive index: [archive index](../../INDEX.md)
+> up: research → archive index: [archive index](../../INDEX.md)
+> up: research/2026 → Research index: [Research index](../index.md)
+
 ## Navigation
 
 **Previous:** [Ukraine 2014 Crimea](2026-11-12_ukraine-2014-crimea.md) · 2026-11-12  
