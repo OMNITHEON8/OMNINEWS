@@ -5,6 +5,8 @@ Reports published in 2026, newest first.
 > up: reports → archive index: [archive index](../../INDEX.md)
 > up: reports/2026 → Reports index: [Reports index](../index.md)
 
+**3 entries**
+
 ## Entries
 
 * [Quantum-Bio Attention Interfaces — Non-Invasive Focus Detection via Isotope-Selective & Coherent Probes](2026-10-20_quantum-bio-attention.md) - Report · 2026-10-20, confidence 0.58. This analysis examines cutting-edge quantum-physics-based approaches to detect human attention/focus without physical interaction, eye/head/hand tracking, AR/VR, or facial expression analysis — and without invasive implants (Neuralink-class). The focus is on…

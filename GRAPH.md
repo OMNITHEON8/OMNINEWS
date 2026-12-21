@@ -2,27 +2,38 @@
 
 Generated from OMNINEWS topic and related-entry links.
 
+## Legend
+
+* Each box groups the entries that share a topic.
+* Dashed arrows link related entries (entries that share tags).
+* If the diagram does not render, browse the [topic hubs](topics/index.md) or the [full index](INDEX.md).
+
 ```mermaid
-flowchart LR
-  t0["Geopolitics"]
-  t1["Cybersecurity"]
-  t2["Science & Technology"]
-  t3["Business & Technology"]
-  t4["Economy & Labor"]
-  t5["Society & Politics"]
-  e0["NVIDIA Jensen Huang"]
-  e1["Ghost Jobs Fake Job Postings"]
-  e2["Flyer of the Identitarian"]
-  e3["Ukraine 2014 Crimea"]
-  e4["Quantum-Bio Attention Interfaces — Non-Invasive Focus Detection via Isotope-Selective & Coherent Probes"]
-  e5["Kim Jong Un Death Rumors"]
-  e6["France Cyber Cold Chain"]
-  t3 --> e0
-  t4 --> e1
-  t5 --> e2
-  t0 --> e3
-  t2 --> e4
-  t0 --> e5
-  t1 --> e6
+flowchart TB
+  subgraph topic0["Geopolitics"]
+    direction LR
+    e3["Ukraine 2014 Crimea"]
+    e5["Kim Jong Un Death Rumors"]
+  end
+  subgraph topic1["Cybersecurity"]
+    direction LR
+    e6["France Cyber Cold Chain"]
+  end
+  subgraph topic2["Science & Technology"]
+    direction LR
+    e4["Quantum-Bio Attention Interfaces — Non-Invasive Focus Detection via Isotope-Selective & Coherent Probes"]
+  end
+  subgraph topic3["Business & Technology"]
+    direction LR
+    e0["NVIDIA Jensen Huang"]
+  end
+  subgraph topic4["Economy & Labor"]
+    direction LR
+    e1["Ghost Jobs Fake Job Postings"]
+  end
+  subgraph topic5["Society & Politics"]
+    direction LR
+    e2["Flyer of the Identitarian"]
+  end
   e3 -.-> e5
 ```

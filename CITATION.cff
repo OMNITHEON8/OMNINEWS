@@ -5,8 +5,8 @@ abstract: "Public, read-only archive of Markdown research dossiers and analysis 
 type: dataset
 authors:
   - name: "OMNITHEON"
-version: "1.0.0"
-date-released: "2026-12-15"
+version: "2026.12.06"
+date-released: "2026-12-06"
 license: MIT
 repository-code: "https://github.com/OMNITHEON8/OMNINEWS"
 url: "https://github.com/OMNITHEON8/OMNINEWS"
